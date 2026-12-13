@@ -1,0 +1,290 @@
+{
+  "published_utc": "2026-12-13T05:30:30Z",
+  "internet_archive": [
+    {
+      "slug": "roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark",
+      "title": "Phoenix Sky Harbor (PHX) Holiday 2026 Waymo & Airport Transfer Fare Benchmark",
+      "codes": [
+        "PHX"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/phx",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark",
+      "title": "San Francisco International (SFO) Holiday 2026 Waymo AirTrain & Transfer Fare Benchmark",
+      "codes": [
+        "SFO"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/sfo",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark",
+      "title": "Los Angeles International (LAX) Holiday 2026 Transfer, LAX-it & Waymo Status Benchmark",
+      "codes": [
+        "LAX",
+        "BUR",
+        "SNA",
+        "LGB"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/lax",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark",
+      "title": "Austin-Bergstrom (AUS) Holiday 2026 Waymo, Tesla Robotaxi & Transfer Fare Benchmark",
+      "codes": [
+        "AUS"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/aus",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark",
+      "title": "Las Vegas Harry Reid (LAS) Holiday 2026 Zoox, Waymo & Strip Transfer Benchmark",
+      "codes": [
+        "LAS"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/las",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark",
+      "title": "San Jose (SJC) & Oakland (OAK) Holiday 2026 Waymo Curbside & Bay Area Transfer Benchmark",
+      "codes": [
+        "SJC",
+        "OAK"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/sjc",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark",
+      "title": "Miami (MIA) & Fort Lauderdale (FLL) Holiday 2026 Airport, Beach & Cruise Port Transfer Benchmark",
+      "codes": [
+        "MIA",
+        "FLL"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/mia",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark",
+      "title": "Orlando (MCO) & Tampa (TPA) Holiday 2026 Family Airport, Disney World & Car-Seat Transfer Benchmark",
+      "codes": [
+        "MCO",
+        "TPA"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/mco",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    },
+    {
+      "slug": "roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark",
+      "title": "New York Metro (JFK, LGA, EWR) Holiday 2026 Airport Flat-Rate Taxi, Rail & Transfer Benchmark",
+      "codes": [
+        "JFK",
+        "LGA",
+        "EWR"
+      ],
+      "details_url": "https://archive.org/details/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark",
+      "pdf_url": "https://archive.org/download/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark.pdf",
+      "csv_url": "https://archive.org/download/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark.csv",
+      "json_url": "https://archive.org/download/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark.json",
+      "canonical_url": "https://roboride.cc/airports/jfk",
+      "http_statuses": {
+        "pdf": 200,
+        "csv": 200,
+        "json": 200
+      }
+    }
+  ],
+  "zenodo": [
+    {
+      "slug": "roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark",
+      "title": "Phoenix Sky Harbor (PHX) Holiday 2026 Waymo & Airport Transfer Fare Benchmark",
+      "record_id": 25144276,
+      "doi": "10.5281/zenodo.25144276",
+      "url": "https://zenodo.org/records/25144276",
+      "canonical_url": "https://roboride.cc/airports/phx"
+    },
+    {
+      "slug": "roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark",
+      "title": "San Francisco International (SFO) Holiday 2026 Waymo AirTrain & Transfer Fare Benchmark",
+      "record_id": 25144281,
+      "doi": "10.5281/zenodo.25144281",
+      "url": "https://zenodo.org/records/25144281",
+      "canonical_url": "https://roboride.cc/airports/sfo"
+    },
+    {
+      "slug": "roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark",
+      "title": "Los Angeles International (LAX) Holiday 2026 Transfer, LAX-it & Waymo Status Benchmark",
+      "record_id": 25144285,
+      "doi": "10.5281/zenodo.25144285",
+      "url": "https://zenodo.org/records/25144285",
+      "canonical_url": "https://roboride.cc/airports/lax"
+    },
+    {
+      "slug": "roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark",
+      "title": "Austin-Bergstrom (AUS) Holiday 2026 Waymo, Tesla Robotaxi & Transfer Fare Benchmark",
+      "record_id": 25144287,
+      "doi": "10.5281/zenodo.25144287",
+      "url": "https://zenodo.org/records/25144287",
+      "canonical_url": "https://roboride.cc/airports/aus"
+    },
+    {
+      "slug": "roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark",
+      "title": "Las Vegas Harry Reid (LAS) Holiday 2026 Zoox, Waymo & Strip Transfer Benchmark",
+      "record_id": 25144290,
+      "doi": "10.5281/zenodo.25144290",
+      "url": "https://zenodo.org/records/25144290",
+      "canonical_url": "https://roboride.cc/airports/las"
+    },
+    {
+      "slug": "roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark",
+      "title": "New York Metro (JFK, LGA, EWR) Holiday 2026 Airport Flat-Rate Taxi, Rail & Transfer Benchmark",
+      "record_id": 25144292,
+      "doi": "10.5281/zenodo.25144292",
+      "url": "https://zenodo.org/records/25144292",
+      "canonical_url": "https://roboride.cc/airports/jfk"
+    },
+    {
+      "slug": "roboride-dec-2026-london-heathrow-lhr-holiday-airport-transfer-benchmark",
+      "title": "London Heathrow (LHR) Holiday 2026 Express Rail, Elizabeth Line & Private Transfer Benchmark",
+      "record_id": 25144294,
+      "doi": "10.5281/zenodo.25144294",
+      "url": "https://zenodo.org/records/25144294",
+      "canonical_url": "https://roboride.cc/airports/lhr"
+    },
+    {
+      "slug": "roboride-dec-2026-paris-cdg-ory-holiday-airport-transfer-benchmark",
+      "title": "Paris Airports (CDG & ORY) Holiday 2026 Official Fixed Taxi, RER B & Transfer Fare Benchmark",
+      "record_id": 25144296,
+      "doi": "10.5281/zenodo.25144296",
+      "url": "https://zenodo.org/records/25144296",
+      "canonical_url": "https://roboride.cc/airports/cdg"
+    },
+    {
+      "slug": "roboride-dec-2026-global-55-airports-robotaxi-pickup-status-report",
+      "title": "Global Robotaxi Airport Pickup & Transfer Price Master Report (55 Airports, Dec 2026)",
+      "record_id": 25144300,
+      "doi": "10.5281/zenodo.25144300",
+      "url": "https://zenodo.org/records/25144300",
+      "canonical_url": "https://roboride.cc/airports"
+    },
+    {
+      "slug": "roboride-dec-2026-holiday-car-rental-vs-transfer-vs-robotaxi-breakeven",
+      "title": "Holiday 2026 Airport Car Rental vs. Private Transfer vs. Robotaxi Cost Benchmark (US & EU)",
+      "record_id": 25144302,
+      "doi": "10.5281/zenodo.25144302",
+      "url": "https://zenodo.org/records/25144302",
+      "canonical_url": "https://roboride.cc/compare"
+    },
+    {
+      "slug": "roboride-dec-2026-atl-dfw-iah-southern-hubs-airport-transfer-benchmark",
+      "title": "Atlanta (ATL), Dallas (DFW/DAL) & Houston (IAH/HOU) Holiday 2026 Airport Transfer Benchmark",
+      "record_id": 25144312,
+      "doi": "10.5281/zenodo.25144312",
+      "url": "https://zenodo.org/records/25144312",
+      "canonical_url": "https://roboride.cc/airports/atl"
+    },
+    {
+      "slug": "roboride-dec-2026-ord-den-bos-sea-dca-winter-airport-transfer-benchmark",
+      "title": "Chicago (ORD), Denver (DEN), Boston (BOS), Seattle (SEA) & DC (DCA/IAD) Holiday 2026 Benchmark",
+      "record_id": 25144314,
+      "doi": "10.5281/zenodo.25144314",
+      "url": "https://zenodo.org/records/25144314",
+      "canonical_url": "https://roboride.cc/airports/ord"
+    },
+    {
+      "slug": "roboride-dec-2026-europe-ams-mad-fco-holiday-airport-transfer-benchmark",
+      "title": "Amsterdam (AMS), Madrid (MAD) & Rome (FCO/CIA) Holiday 2026 EU Airport Transfer Benchmark",
+      "record_id": 25144318,
+      "doi": "10.5281/zenodo.25144318",
+      "url": "https://zenodo.org/records/25144318",
+      "canonical_url": "https://roboride.cc/airports/ams"
+    },
+    {
+      "slug": "roboride-dec-2026-apac-mea-hnd-nrt-sin-dxb-auh-robotaxi-transfer-benchmark",
+      "title": "Tokyo (HND/NRT), Singapore (SIN), Dubai (DXB) & Abu Dhabi (AUH) Holiday 2026 Benchmark",
+      "record_id": 25144324,
+      "doi": "10.5281/zenodo.25144324",
+      "url": "https://zenodo.org/records/25144324",
+      "canonical_url": "https://roboride.cc/airports/hnd"
+    },
+    {
+      "slug": "roboride-dec-2026-waymo-holiday-pricing-safety-airport-reference",
+      "title": "Waymo Rider Holiday 2026 Complete Airport Pickup, Pricing, Safety & Rules Reference",
+      "record_id": 25144328,
+      "doi": "10.5281/zenodo.25144328",
+      "url": "https://zenodo.org/records/25144328",
+      "canonical_url": "https://roboride.cc/providers/waymo"
+    }
+  ],
+  "github": [],
+  "updated_utc": "2026-12-13T05:40:48Z"
+}
