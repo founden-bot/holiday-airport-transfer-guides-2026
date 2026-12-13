@@ -1,28 +1,41 @@
-# Holiday 2026 Airport Ground-Transport Playbooks & Transfer Price Index (77 Guides, 55 Airports)
+# December 2026 Holiday Airport-Transfer & Robotaxi Fare Benchmarks (Roboride.cc)
 
-**Live interactive comparison & airport guides:** [https://roboride.cc/airports](https://roboride.cc/airports)  
-**Open CSV/JSON feeds:** [https://roboride.cc/data](https://roboride.cc/data)  
-**Public MCP server (zero auth):** `https://roboride.cc/api/mcp`  
-**Permanent DataCite DOIs:** [Zenodo 10.5281/zenodo.25139225](https://doi.org/10.5281/zenodo.25139225) · [Figshare 10.6084/m9.figshare.35306608](https://doi.org/10.6084/m9.figshare.35306608)  
-**License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution to Roboride.cc)
+Open-access CC BY 4.0 PDF reports and CSV/JSON datasets covering Waymo/Zoox airport pickups, flat-rate taxis, airport rail, pre-booked private transfers, and car rentals across 55 global airports for Dec 15, 2026 – Jan 5, 2027 peak travel.
 
-## What Is Inside
+- **Live interactive robotaxi map & 55 airport guides:** https://roboride.cc/airports
+- **Open Data & Streamable HTTP MCP Server:** https://roboride.cc/data (`https://roboride.cc/api/mcp`)
+- **Live HTML Benchmark Hub (GitHub Pages):** https://founden-bot.github.io/holiday-airport-transfer-guides-2026/
 
-This repository indexes **77 verified December 2026 airport & city ground-transport guides** and **55 major global airports** (including **8 live commercial robotaxi airport pickups** and **31 sourced pre-booked private sedan transfer starting fares**).
+## 9 Permanent Internet Archive Benchmark PDFs + CSV/JSON
 
-| File | Description |
-|---|---|
-| `airport-transfer-guides-2026.csv` | Complete index of 77 verified 2026 airport pickup, transfer, flat-rate taxi, and transit guides on Roboride.cc |
-| `robotaxi-airports-transfers-2026.csv` | 55 global airports with live robotaxi pickup status, curb/SkyTrain rules, and sourced pre-booked sedan fares |
-| `roboride-holiday-2026-report.html` | Self-contained Holiday 2026 Airport Ground Transport Benchmark Report |
-| `CITATION.cff` | Citation File Format metadata |
+| # | Benchmark | PDF | CSV | Archive Page | Live Guide |
+|---|---|---|---|---|---|
+| 01 | Phoenix Sky Harbor (PHX) Holiday 2026 Waymo & Airport Transfer Fare Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-phx-sky-harbor-waymo-airport-benchmark) | https://roboride.cc/airports/phx |
+| 02 | San Francisco International (SFO) Holiday 2026 Waymo AirTrain & Transfer Fare Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-sfo-waymo-airtrain-airport-transfer-benchmark) | https://roboride.cc/airports/sfo |
+| 03 | Los Angeles International (LAX) Holiday 2026 Transfer, LAX-it & Waymo Status Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-lax-holiday-airport-transfer-waymo-benchmark) | https://roboride.cc/airports/lax |
+| 04 | Austin-Bergstrom (AUS) Holiday 2026 Waymo, Tesla Robotaxi & Transfer Fare Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-aus-austin-robotaxi-airport-transfer-benchmark) | https://roboride.cc/airports/aus |
+| 05 | Las Vegas Harry Reid (LAS) Holiday 2026 Zoox, Waymo & Strip Transfer Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-las-vegas-zoox-waymo-strip-transfer-benchmark) | https://roboride.cc/airports/las |
+| 06 | San Jose (SJC) & Oakland (OAK) Holiday 2026 Waymo Curbside & Bay Area Transfer Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-sjc-oak-silicon-valley-waymo-transfer-benchmark) | https://roboride.cc/airports/sjc |
+| 07 | Miami (MIA) & Fort Lauderdale (FLL) Holiday 2026 Airport, Beach & Cruise Port Transfer Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-miami-fll-holiday-airport-cruise-transfer-benchmark) | https://roboride.cc/airports/mia |
+| 08 | Orlando (MCO) & Tampa (TPA) Holiday 2026 Family Airport, Disney World & Car-Seat Transfer Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-orlando-mco-tpa-disney-holiday-transfer-benchmark) | https://roboride.cc/airports/mco |
+| 09 | New York Metro (JFK, LGA, EWR) Holiday 2026 Airport Flat-Rate Taxi, Rail & Transfer Benchmark | [PDF](https://archive.org/download/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark.pdf) | [CSV](https://archive.org/download/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark.csv) | [Archive](https://archive.org/details/roboride-dec-2026-nyc-jfk-lga-ewr-holiday-transfer-benchmark) | https://roboride.cc/airports/jfk |
 
-## Top Holiday 2026 Airport Guides
+## 15 Permanent Zenodo DOI Reports
 
-- **New York JFK -> Manhattan:** Flat taxi vs. AirTrain + LIRR vs. pre-booked transfers ([Guide](https://roboride.cc/blog/jfk-to-manhattan-taxi-airtrain-subway-transfer))
-- **Phoenix Sky Harbor (PHX):** Live Waymo SkyTrain & curb pickup guide ([Guide](https://roboride.cc/airports/phx))
-- **San Francisco (SFO):** Waymo status, BART, taxi & pre-booked transfers ([Guide](https://roboride.cc/airports/sfo))
-- **Los Angeles (LAX):** LAX-it, FlyAway, Waymo coverage & private pickups ([Guide](https://roboride.cc/airports/lax))
-- **Orlando (MCO):** Family transfers to Disney World / Universal with car seats ([Guide](https://roboride.cc/airports/mco))
-- **Las Vegas (LAS):** Zoox Strip & Resort corridor pickups vs. flat-zone taxis ([Guide](https://roboride.cc/airports/las))
-- **London Heathrow (LHR) & Paris CDG:** Fixed-price private sedan vs. rail comparisons ([All 55 Airports](https://roboride.cc/airports))
+| Report | DOI | Live Guide |
+|---|---|---|
+| Phoenix Sky Harbor (PHX) Holiday 2026 Waymo & Airport Transfer Fare Benchmark | [10.5281/zenodo.25144276](https://zenodo.org/records/25144276) | https://roboride.cc/airports/phx |
+| San Francisco International (SFO) Holiday 2026 Waymo AirTrain & Transfer Fare Benchmark | [10.5281/zenodo.25144281](https://zenodo.org/records/25144281) | https://roboride.cc/airports/sfo |
+| Los Angeles International (LAX) Holiday 2026 Transfer, LAX-it & Waymo Status Benchmark | [10.5281/zenodo.25144285](https://zenodo.org/records/25144285) | https://roboride.cc/airports/lax |
+| Austin-Bergstrom (AUS) Holiday 2026 Waymo, Tesla Robotaxi & Transfer Fare Benchmark | [10.5281/zenodo.25144287](https://zenodo.org/records/25144287) | https://roboride.cc/airports/aus |
+| Las Vegas Harry Reid (LAS) Holiday 2026 Zoox, Waymo & Strip Transfer Benchmark | [10.5281/zenodo.25144290](https://zenodo.org/records/25144290) | https://roboride.cc/airports/las |
+| New York Metro (JFK, LGA, EWR) Holiday 2026 Airport Flat-Rate Taxi, Rail & Transfer Benchmark | [10.5281/zenodo.25144292](https://zenodo.org/records/25144292) | https://roboride.cc/airports/jfk |
+| London Heathrow (LHR) Holiday 2026 Express Rail, Elizabeth Line & Private Transfer Benchmark | [10.5281/zenodo.25144294](https://zenodo.org/records/25144294) | https://roboride.cc/airports/lhr |
+| Paris Airports (CDG & ORY) Holiday 2026 Official Fixed Taxi, RER B & Transfer Fare Benchmark | [10.5281/zenodo.25144296](https://zenodo.org/records/25144296) | https://roboride.cc/airports/cdg |
+| Global Robotaxi Airport Pickup & Transfer Price Master Report (55 Airports, Dec 2026) | [10.5281/zenodo.25144300](https://zenodo.org/records/25144300) | https://roboride.cc/airports |
+| Holiday 2026 Airport Car Rental vs. Private Transfer vs. Robotaxi Cost Benchmark (US & EU) | [10.5281/zenodo.25144302](https://zenodo.org/records/25144302) | https://roboride.cc/compare |
+| Atlanta (ATL), Dallas (DFW/DAL) & Houston (IAH/HOU) Holiday 2026 Airport Transfer Benchmark | [10.5281/zenodo.25144312](https://zenodo.org/records/25144312) | https://roboride.cc/airports/atl |
+| Chicago (ORD), Denver (DEN), Boston (BOS), Seattle (SEA) & DC (DCA/IAD) Holiday 2026 Benchmark | [10.5281/zenodo.25144314](https://zenodo.org/records/25144314) | https://roboride.cc/airports/ord |
+| Amsterdam (AMS), Madrid (MAD) & Rome (FCO/CIA) Holiday 2026 EU Airport Transfer Benchmark | [10.5281/zenodo.25144318](https://zenodo.org/records/25144318) | https://roboride.cc/airports/ams |
+| Tokyo (HND/NRT), Singapore (SIN), Dubai (DXB) & Abu Dhabi (AUH) Holiday 2026 Benchmark | [10.5281/zenodo.25144324](https://zenodo.org/records/25144324) | https://roboride.cc/airports/hnd |
+| Waymo Rider Holiday 2026 Complete Airport Pickup, Pricing, Safety & Rules Reference | [10.5281/zenodo.25144328](https://zenodo.org/records/25144328) | https://roboride.cc/providers/waymo |
