@@ -1,0 +1,11 @@
+iata,airport,status,pickup_spot,guide_url
+"PHX","Phoenix Sky Harbor","Curbside Live (24/7, All Riders)","Terminals 3 & 4 Level 1 outer curb (south door 8) + 44th St & 24th St SkyTrain","https://roboride.cc/blog/waymo-to-phx-airport-dropoff-terminal-3-4-skytrain-holiday-2026"
+"LAS","Las Vegas Harry Reid","Curbside Live (Zoox + Waymo)","Zoox T1/T3 designated spots; Waymo T1 & T3 Level 0","https://roboride.cc/blog/las-vegas-harry-reid-holiday-arrival-strip-zoox-waymo-2026"
+"SJC","San Jose Mineta","Curbside Live (All Riders)","Terminal A Stop 9 & Terminal B Stop 7; Departures curb drop-off","https://roboride.cc/blog/sjc-san-jose-waymo-holiday-airport-pickup-parking-2026"
+"SAT","San Antonio International","Curbside Live (All Riders)","Terminals A & B Departures curb & Arrivals outer curb near Rideshare Zone 2","https://roboride.cc/blog/sat-san-antonio-waymo-holiday-airport-arrival-riverwalk-2026"
+"BNA","Nashville International","Curbside Live (Eligible Riders)","Terminal Garage 2 Level 1 Ground Transportation Center","https://roboride.cc/blog/bna-nashville-waymo-lyft-holiday-airport-arrival-parking-2026"
+"SFO","San Francisco International","Offsite/AirTrain (Eligible Riders)","Rental Car Center (~15m AirTrain), Grand Hyatt (~10m AirTrain), Int'l Courtyard G L1","https://roboride.cc/blog/waymo-to-sfo-airport-dropoff-airtrain-rental-car-center-2026"
+"AUH","Abu Dhabi Zayed Int'l","Curbside Live (WeRide via Uber/TXAI)","Designated autonomous zone serving Yas Island & Saadiyat","https://roboride.cc/blog/dxb-auh-dubai-abu-dhabi-nye-holiday-airport-transfer-2026"
+"LAX","Los Angeles International","No Terminal Pickup (City Live)","Boundary edge near LAX/Metro Transit Center; use fixed transfer ($75+)","https://roboride.cc/blog/waymo-to-lax-airport-dropoff-workaround-lax-it-holiday-2026"
+"AUS","Austin-Bergstrom","No Terminal Pickup (Waymo-on-Uber City Only)","Uber excludes AUS trips; Tesla lists no AUS pickup","https://roboride.cc/blog/waymo-to-austin-airport-aus-uber-pickup-holiday-2026"
+"MIA","Miami International","Employee-Only Testing (City Live)","Public Waymo runs in Brickell/Wynwood/Coral Gables, not MIA curb","https://roboride.cc/blog/waymo-to-miami-airport-mia-dropoff-brickell-beach-holiday-2026"
