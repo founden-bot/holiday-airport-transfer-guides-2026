@@ -1,0 +1,137 @@
+region,airport_code,resort_name,resort_slug,country,ski_area,distance_km,duration_min,cheapest_usd,cheapest_eur,pricing_basis,source_operator,read_on,canonical_url
+Alps,GVA,Avoriaz,avoriaz,France,Portes du Soleil,91,152,267,237,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/avoriaz
+Alps,GVA,Chamonix,chamonix,France,Haute-Savoie,103,80,231,205,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/chamonix
+Alps,GVA,Courchevel,courchevel,France,Les 3 Vallées,185,190,381,340,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/courchevel
+Alps,GVA,Crans-Montana,crans-montana,Switzerland,Valais,195,155,574,512,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/crans-montana
+Alps,GVA,Flaine,flaine,France,Grand Massif,95,90,274,244,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/flaine
+Alps,GVA,La Clusaz,la-clusaz,France,Haute-Savoie,67,60,214,190,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/la-clusaz
+Alps,GVA,La Plagne,la-plagne,France,Paradiski,165,190,403,359,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/la-plagne
+Alps,GVA,Les Arcs,les-arcs,France,Paradiski,161,162,546,487,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/les-arcs
+Alps,GVA,Les Gets,les-gets,France,Portes du Soleil,66,80,223,198,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/les-gets
+Alps,GVA,Les Menuires,les-menuires,France,Les 3 Vallées,157,173,374,333,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/les-menuires
+Alps,GVA,Megève,megeve,France,Haute-Savoie,85,75,223,198,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/megeve
+Alps,GVA,Méribel,meribel,France,Les 3 Vallées,135,130,381,340,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/meribel
+Alps,GVA,Morzine,morzine,France,Portes du Soleil,79,80,223,198,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/morzine
+Alps,GVA,Saas-Fee,saas-fee,Switzerland,Valais,225,220,494,440,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/saas-fee
+Alps,GVA,Saint-Gervais,saint-gervais,France,Haute-Savoie,89,98,245,218,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/saint-gervais
+Alps,GVA,Samoëns,samoens,France,Grand Massif,79,65,225,200,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/samoens
+Alps,GVA,Tignes,tignes,France,Espace Killy,226,230,417,372,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/tignes
+Alps,GVA,Val d'Isère,val-disere,France,Espace Killy,227,165,417,372,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/val-disere
+Alps,GVA,Val Thorens,val-thorens,France,Les 3 Vallées,161,169,381,340,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/val-thorens
+Alps,GVA,Verbier,verbier,Switzerland,Valais,160,110,475,423,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/verbier
+Alps,GVA,Villars-sur-Ollon,villars-sur-ollon,Switzerland,Vaud,122,90,395,352,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/villars-sur-ollon
+Alps,GVA,Zermatt (Täsch),zermatt-tasch,Switzerland,Valais,255,180,669,597,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gva/to/zermatt-tasch
+Alps,ZRH,Arosa,arosa,Switzerland,Graubünden,152,150,502,448,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/arosa
+Alps,ZRH,Davos,davos,Switzerland,Graubünden,178,177,430,383,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/davos
+Alps,ZRH,Engelberg,engelberg,Switzerland,Central Switzerland,100,75,286,255,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/engelberg
+Alps,ZRH,Flims Laax,flims-laax,Switzerland,Graubünden,142,120,403,359,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/flims-laax
+Alps,ZRH,Grindelwald,grindelwald,Switzerland,Bernese Oberland,165,175,395,352,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/grindelwald
+Alps,ZRH,Klosters,klosters,Switzerland,Graubünden,150,105,431,384,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/klosters
+Alps,ZRH,Lech am Arlberg,lech-am-arlberg,Austria,Arlberg,215,160,573,511,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/lech-am-arlberg
+Alps,ZRH,St. Anton am Arlberg,st-anton-am-arlberg,Austria,Arlberg,195,125,502,448,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/st-anton-am-arlberg
+Alps,ZRH,St. Moritz,st-moritz,Switzerland,Graubünden,201,180,573,511,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/st-moritz
+Alps,ZRH,Zermatt (Täsch),zermatt-tasch,Switzerland,Valais,236,270,869,775,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/zrh/to/zermatt-tasch
+Alps,INN,Alpbach,alpbach,Austria,Tyrol,60,50,168,150,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/alpbach
+Alps,INN,Hintertux,hintertux,Austria,Zillertal,98,130,243,216,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/hintertux
+Alps,INN,Ischgl,ischgl,Austria,Paznaun,96,65,243,216,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/ischgl
+Alps,INN,Kitzbühel,kitzbuhel,Austria,Tyrol,99,70,255,227,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/kitzbuhel
+Alps,INN,Lech am Arlberg,lech-am-arlberg,Austria,Arlberg,112,80,250,222,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/lech-am-arlberg
+Alps,INN,Mayrhofen,mayrhofen,Austria,Zillertal,76,60,192,171,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/mayrhofen
+Alps,INN,Obergurgl,obergurgl,Austria,Ötztal,94,75,263,234,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/obergurgl
+Alps,INN,Seefeld in Tirol,seefeld-in-tirol,Austria,Tyrol,27,58,77,68,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/seefeld-in-tirol
+Alps,INN,Selva di Val Gardena,selva-di-val-gardena,Italy,Dolomites,121,100,269,240,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/selva-di-val-gardena
+Alps,INN,Serfaus,serfaus,Austria,Tyrol,89,65,228,202,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/serfaus
+Alps,INN,Sölden,solden,Austria,Ötztal,80,60,189,168,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/solden
+Alps,INN,St. Anton am Arlberg,st-anton-am-arlberg,Austria,Arlberg,93,60,239,212,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/inn/to/st-anton-am-arlberg
+Alps,SZG,Bad Gastein,bad-gastein,Austria,Gastein,96,75,269,240,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/bad-gastein
+Alps,SZG,Bad Hofgastein,bad-hofgastein,Austria,Gastein,89,65,269,240,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/bad-hofgastein
+Alps,SZG,Flachau,flachau,Austria,Ski amadé,72,50,172,152,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/flachau
+Alps,SZG,Kaprun,kaprun,Austria,Salzburg,100,80,236,210,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/kaprun
+Alps,SZG,Kitzbühel,kitzbuhel,Austria,Tyrol,74,65,176,156,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/kitzbuhel
+Alps,SZG,Obertauern,obertauern,Austria,Salzburg,93,65,220,196,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/obertauern
+Alps,SZG,Schladming,schladming,Austria,Styria,90,65,213,190,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/schladming
+Alps,SZG,Zell am See,zell-am-see,Austria,Salzburg,82,85,226,201,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/szg/to/zell-am-see
+Alps,LYS,Alpe d'Huez,alpe-dhuez,France,Isère,152,120,474,423,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/alpe-dhuez
+Alps,LYS,Chamonix,chamonix,France,Haute-Savoie,221,130,617,550,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/chamonix
+Alps,LYS,Courchevel,courchevel,France,Les 3 Vallées,188,135,554,494,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/courchevel
+Alps,LYS,La Plagne,la-plagne,France,Paradiski,198,140,601,536,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/la-plagne
+Alps,LYS,Les Deux Alpes,les-deux-alpes,France,Isère,157,120,443,395,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/les-deux-alpes
+Alps,LYS,Megève,megeve,France,Haute-Savoie,200,140,632,564,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/megeve
+Alps,LYS,Méribel,meribel,France,Les 3 Vallées,180,120,554,494,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/meribel
+Alps,LYS,Tignes,tignes,France,Espace Killy,219,160,617,550,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/tignes
+Alps,LYS,Val d'Isère,val-disere,France,Espace Killy,221,160,632,564,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/val-disere
+Alps,LYS,Val Thorens,val-thorens,France,Les 3 Vallées,200,145,586,522,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/lys/to/val-thorens
+Alps,TRN,Bardonecchia,bardonecchia,Italy,Piedmont,110,85,364,324,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/bardonecchia
+Alps,TRN,Cervinia,cervinia,Italy,Aosta Valley,120,100,418,372,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/cervinia
+Alps,TRN,Champoluc,champoluc,Italy,Aosta Valley,107,85,364,324,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/champoluc
+Alps,TRN,Courmayeur,courmayeur,Italy,Aosta Valley,155,90,512,456,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/courmayeur
+Alps,TRN,La Thuile,la-thuile,Italy,Aosta Valley,160,110,512,456,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/la-thuile
+Alps,TRN,Montgenèvre,montgenevre,France,Via Lattea,115,100,377,336,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/montgenevre
+Alps,TRN,Sauze d'Oulx,sauze-doulx,Italy,Via Lattea,97,65,364,324,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/sauze-doulx
+Alps,TRN,Sestriere,sestriere,Italy,Via Lattea,110,75,364,324,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/trn/to/sestriere
+Alps,GNB,Alpe d'Huez,alpe-dhuez,France,Isère,108,100,365,325,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/alpe-dhuez
+Alps,GNB,Courchevel,courchevel,France,Les 3 Vallées,176,135,601,536,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/courchevel
+Alps,GNB,La Plagne,la-plagne,France,Paradiski,200,140,617,550,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/la-plagne
+Alps,GNB,Les Deux Alpes,les-deux-alpes,France,Isère,110,90,459,409,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/les-deux-alpes
+Alps,GNB,Les Menuires,les-menuires,France,Les 3 Vallées,180,150,617,550,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/les-menuires
+Alps,GNB,Méribel,meribel,France,Les 3 Vallées,168,120,586,522,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/meribel
+Alps,GNB,Tignes,tignes,France,Espace Killy,215,160,632,564,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/tignes
+Alps,GNB,Val d'Isère,val-disere,France,Espace Killy,210,160,632,564,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/val-disere
+Alps,GNB,Val Thorens,val-thorens,France,Les 3 Vallées,188,140,632,564,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/gnb/to/val-thorens
+Alps,CMF,Courchevel,courchevel,France,Les 3 Vallées,111,95,459,409,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/courchevel
+Alps,CMF,La Plagne,la-plagne,France,Paradiski,125,100,459,409,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/la-plagne
+Alps,CMF,La Rosière,la-rosiere,France,Tarentaise,137,140,601,536,"Business (up to 3 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/la-rosiere
+Alps,CMF,Les Arcs,les-arcs,France,Paradiski,126,100,474,423,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/les-arcs
+Alps,CMF,Les Menuires,les-menuires,France,Les 3 Vallées,117,120,459,409,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/les-menuires
+Alps,CMF,Méribel,meribel,France,Les 3 Vallées,102,80,443,395,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/meribel
+Alps,CMF,Tignes,tignes,France,Espace Killy,142,120,492,438,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/tignes
+Alps,CMF,Val d'Isère,val-disere,France,Espace Killy,144,120,474,423,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/val-disere
+Alps,CMF,Val Thorens,val-thorens,France,Les 3 Vallées,122,100,474,423,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/cmf/to/val-thorens
+Alps,MUC,Ischgl,ischgl,Austria,Paznaun,243,207,457,408,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/ischgl
+Alps,MUC,Kaprun,kaprun,Austria,Salzburg,218,160,513,457,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/kaprun
+Alps,MUC,Kitzbühel,kitzbuhel,Austria,Tyrol,168,115,398,354,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/kitzbuhel
+Alps,MUC,Mayrhofen,mayrhofen,Austria,Zillertal,197,125,351,313,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/mayrhofen
+Alps,MUC,Saalbach-Hinterglemm,saalbach-hinterglemm,Austria,Salzburg,217,160,457,408,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/saalbach-hinterglemm
+Alps,MUC,Seefeld in Tirol,seefeld-in-tirol,Austria,Tyrol,162,120,376,335,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/seefeld-in-tirol
+Alps,MUC,Serfaus,serfaus,Austria,Tyrol,235,197,534,476,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/serfaus
+Alps,MUC,Sölden,solden,Austria,Ötztal,244,201,489,436,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/muc/to/solden
+Alps,MXP,Courmayeur,courmayeur,Italy,Aosta Valley,215,120,491,438,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/mxp/to/courmayeur
+Alps,MXP,St. Moritz,st-moritz,Switzerland,Graubünden,207,170,485,432,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/mxp/to/st-moritz
+Alps,MXP,Zermatt (Täsch),zermatt-tasch,Switzerland,Valais,192,180,525,468,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/mxp/to/zermatt-tasch
+Alps,VCE,Cortina d'Ampezzo,cortina-dampezzo,Italy,Dolomites,149,115,431,388,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-17,https://roboride.cc/airports/vce/to/cortina-dampezzo
+Alps,VCE,Selva di Val Gardena,selva-di-val-gardena,Italy,Dolomites,206,227,528,475,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-17,https://roboride.cc/airports/vce/to/selva-di-val-gardena
+Alps,VCE,Ortisei,ortisei,Italy,Dolomites,312,225,554,499,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-17,https://roboride.cc/airports/vce/to/ortisei
+Alps,VRN,Madonna di Campiglio,madonna-di-campiglio,Italy,Dolomites,175,140,401,357,"Minivan 4PAX (up to 4 riders, 4 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/vrn/to/madonna-di-campiglio
+Alps,VRN,Selva di Val Gardena,selva-di-val-gardena,Italy,Dolomites,192,130,533,475,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/vrn/to/selva-di-val-gardena
+Alps,VRN,Ortisei,ortisei,Italy,Dolomites,186,120,515,459,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/vrn/to/ortisei
+Alps,VRN,Canazei,canazei,Italy,Dolomites,201,155,533,475,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/vrn/to/canazei
+Alps,BCN,Andorra la Vella,andorra-la-vella,Andorra,Pyrenees,202,170,306,275,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-17,https://roboride.cc/airports/bcn/to/andorra-la-vella
+Alps,YVR,Whistler,whistler,Canada,British Columbia,135,120,384,,"Comfort (up to 4 riders, 3 bags, whole car one way)",Kiwitaxi,2026-12-16,https://roboride.cc/airports/yvr/to/whistler
+US,DEN,Vail,vail,United States,,,,99,,from $99 per person,Viator,2026-12-16,https://roboride.cc/airports/den/to/vail
+US,DEN,Breckenridge,breckenridge,United States,,,,79,,from $79 per person,Viator,2026-12-16,https://roboride.cc/airports/den/to/breckenridge
+US,DEN,Winter Park,winter-park,United States,,,,337,,"from $337, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/den/to/winter-park
+US,DEN,Keystone,keystone,United States,,,,129,,from $129 per person,Viator,2026-12-16,https://roboride.cc/airports/den/to/keystone
+US,DEN,Copper Mountain,copper-mountain,United States,,,,537,,"from $537, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/den/to/copper-mountain
+US,DEN,Beaver Creek,beaver-creek,United States,,,,99,,from $99 per person,Viator,2026-12-16,https://roboride.cc/airports/den/to/beaver-creek
+US,DEN,Steamboat Springs,steamboat-springs,United States,,,,771,,"from $771, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/den/to/steamboat-springs
+US,DEN,Aspen,aspen,United States,,,,1200,,"from $1,200 per group",Viator,2026-12-16,https://roboride.cc/airports/den/to/aspen
+US,SLC,Park City,park-city,United States,,,,299,,from $299 per group,Viator,2026-12-16,https://roboride.cc/airports/slc/to/park-city
+US,SLC,Deer Valley,deer-valley,United States,,,,299,,from $299 per group,Viator,2026-12-16,https://roboride.cc/airports/slc/to/deer-valley
+US,SLC,Snowbird,snowbird,United States,,,,52,,"a shared shuttle from $52 per adult one way, or a private vehicle",Alta Snowbird Shuttle,2026-12-16,https://roboride.cc/airports/slc/to/snowbird
+US,SLC,Alta,alta,United States,,,,52,,"a shared shuttle from $52 per adult one way, or a private vehicle",Alta Snowbird Shuttle,2026-12-16,https://roboride.cc/airports/slc/to/alta
+US,SLC,Brighton,brighton,United States,,,,208,,"a private SUV from $208 one way for 1 to 2 passengers, $248 for up to 4",Utah Mountain Shuttle,2026-12-16,https://roboride.cc/airports/slc/to/brighton
+US,SLC,Solitude,solitude,United States,,,,208,,"a private SUV from $208 one way for 1 to 2 passengers, $248 for up to 4",Utah Mountain Shuttle,2026-12-16,https://roboride.cc/airports/slc/to/solitude
+US,SLC,Snowbasin,snowbasin,United States,,,,248,,a private SUV from $248 one way for up to 4 passengers,Utah Mountain Shuttle,2026-12-16,https://roboride.cc/airports/slc/to/snowbasin
+US,EGE,Vail,vail,United States,,,,325,,from $325 per group,Viator,2026-12-16,https://roboride.cc/airports/ege/to/vail
+US,EGE,Beaver Creek,beaver-creek,United States,,,,325,,from $325 per group,Viator,2026-12-16,https://roboride.cc/airports/ege/to/beaver-creek
+US,EGE,Copper Mountain,copper-mountain,United States,,,,615,,a private SUV from $615 one way for up to 4 passengers,Blue Sky Limo,2026-12-16,https://roboride.cc/airports/ege/to/copper-mountain
+US,EGE,Breckenridge,breckenridge,United States,,,,958,,"from $958, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/ege/to/breckenridge
+US,EGE,Aspen,aspen,United States,,,,654,,from $654 per group,Viator,2026-12-16,https://roboride.cc/airports/ege/to/aspen
+US,JAC,Teton Village,teton-village,United States,,,,150,,from $150 per group,Viator,2026-12-16,https://roboride.cc/airports/jac/to/teton-village
+US,JAC,Snow King Mountain,snow-king-mountain,United States,,,,110,,from $110 per group,Viator,2026-12-16,https://roboride.cc/airports/jac/to/snow-king-mountain
+US,RNO,Palisades Tahoe,palisades-tahoe,United States,,,,395,,"from $395, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/rno/to/palisades-tahoe
+US,RNO,Northstar,northstar,United States,,,,395,,"from $395, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/rno/to/northstar
+US,RNO,Heavenly,heavenly,United States,,,,307,,"from $307, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/rno/to/heavenly
+US,RNO,Mount Rose,mount-rose,United States,,,,,,,,,https://roboride.cc/airports/rno/to/mount-rose
+US,RNO,Kirkwood,kirkwood,United States,,,,929,,"a taxi from $929 for up to 2 passengers, or an SUV for up to 5 from $952",Ridebooker,2026-12-16,https://roboride.cc/airports/rno/to/kirkwood
+US,RNO,Mammoth Mountain,mammoth-mountain,United States,,,,510,,"from $510, the price varying with the size of the group",Viator,2026-12-16,https://roboride.cc/airports/rno/to/mammoth-mountain
