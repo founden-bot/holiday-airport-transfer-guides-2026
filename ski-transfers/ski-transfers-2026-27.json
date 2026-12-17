@@ -1,0 +1,6162 @@
+{
+  "name": "Roboride.cc Winter 2026-27 Airport-to-Ski-Resort Transfer Prices Dataset",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "Roboride.cc (https://roboride.cc/ski-transfers)",
+  "updated_on": "2026-12-16",
+  "counts": {
+    "alpine_routes": 108,
+    "alpine_resorts": 66,
+    "us_routes": 28
+  },
+  "alpine_routes": [
+    {
+      "airport": "GVA",
+      "resort": "Avoriaz",
+      "resort_slug": "avoriaz",
+      "country": "France",
+      "ski_area": "Portes du Soleil",
+      "km": 91,
+      "minutes": 152,
+      "cheapest_usd": 267,
+      "cheapest_eur": 237,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 267,
+          "eur": 237
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 274,
+          "eur": 244
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 389,
+          "eur": 346
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 932,
+          "eur": 832
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 932,
+          "eur": 832
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/avoriaz"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Chamonix",
+      "resort_slug": "chamonix",
+      "country": "France",
+      "ski_area": "Haute-Savoie",
+      "km": 103,
+      "minutes": 80,
+      "cheapest_usd": 231,
+      "cheapest_eur": 205,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 231,
+          "eur": 205
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 287,
+          "eur": 256
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 359,
+          "eur": 320
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 439,
+          "eur": 391
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 789,
+          "eur": 704
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/chamonix"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Courchevel",
+      "resort_slug": "courchevel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 185,
+      "minutes": 190,
+      "cheapest_usd": 381,
+      "cheapest_eur": 340,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 381,
+          "eur": 340
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 381,
+          "eur": 340
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 561,
+          "eur": 500
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1377,
+          "eur": 1229
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/courchevel"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Crans-Montana",
+      "resort_slug": "crans-montana",
+      "country": "Switzerland",
+      "ski_area": "Valais",
+      "km": 195,
+      "minutes": 155,
+      "cheapest_usd": 574,
+      "cheapest_eur": 512,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 574,
+          "eur": 512
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 589,
+          "eur": 525
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 753,
+          "eur": 672
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1291,
+          "eur": 1152
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/crans-montana"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Flaine",
+      "resort_slug": "flaine",
+      "country": "France",
+      "ski_area": "Grand Massif",
+      "km": 95,
+      "minutes": 90,
+      "cheapest_usd": 274,
+      "cheapest_eur": 244,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 274,
+          "eur": 244
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 276,
+          "eur": 246
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 389,
+          "eur": 346
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 475,
+          "eur": 423
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 717,
+          "eur": 640
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/flaine"
+    },
+    {
+      "airport": "GVA",
+      "resort": "La Clusaz",
+      "resort_slug": "la-clusaz",
+      "country": "France",
+      "ski_area": "Haute-Savoie",
+      "km": 67,
+      "minutes": 60,
+      "cheapest_usd": 214,
+      "cheapest_eur": 190,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 214,
+          "eur": 190
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 231,
+          "eur": 205
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 389,
+          "eur": 346
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 389,
+          "eur": 346
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 561,
+          "eur": 500
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 561,
+          "eur": 500
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 646,
+          "eur": 576
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/la-clusaz"
+    },
+    {
+      "airport": "GVA",
+      "resort": "La Plagne",
+      "resort_slug": "la-plagne",
+      "country": "France",
+      "ski_area": "Paradiski",
+      "km": 165,
+      "minutes": 190,
+      "cheapest_usd": 403,
+      "cheapest_eur": 359,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 574,
+          "eur": 512
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 690,
+          "eur": 615
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1362,
+          "eur": 1216
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1362,
+          "eur": 1216
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/la-plagne"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Les Arcs",
+      "resort_slug": "les-arcs",
+      "country": "France",
+      "ski_area": "Paradiski",
+      "km": 161,
+      "minutes": 162,
+      "cheapest_usd": 546,
+      "cheapest_eur": 487,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 546,
+          "eur": 487
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 704,
+          "eur": 628
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 717,
+          "eur": 640
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1219,
+          "eur": 1088
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1219,
+          "eur": 1088
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1291,
+          "eur": 1152
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/les-arcs"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Les Gets",
+      "resort_slug": "les-gets",
+      "country": "France",
+      "ski_area": "Portes du Soleil",
+      "km": 66,
+      "minutes": 80,
+      "cheapest_usd": 223,
+      "cheapest_eur": 198,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 223,
+          "eur": 198
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 245,
+          "eur": 218
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 303,
+          "eur": 269
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 374,
+          "eur": 333
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 690,
+          "eur": 615
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 690,
+          "eur": 615
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 717,
+          "eur": 640
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/les-gets"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Les Menuires",
+      "resort_slug": "les-menuires",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 157,
+      "minutes": 173,
+      "cheapest_usd": 374,
+      "cheapest_eur": 333,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 374,
+          "eur": 333
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 374,
+          "eur": 333
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 690,
+          "eur": 615
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1349,
+          "eur": 1204
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1349,
+          "eur": 1204
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/les-menuires"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Megève",
+      "resort_slug": "megeve",
+      "country": "France",
+      "ski_area": "Haute-Savoie",
+      "km": 85,
+      "minutes": 75,
+      "cheapest_usd": 223,
+      "cheapest_eur": 198,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 223,
+          "eur": 198
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 251,
+          "eur": 224
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 346,
+          "eur": 308
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 789,
+          "eur": 704
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/megeve"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Méribel",
+      "resort_slug": "meribel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 135,
+      "minutes": 130,
+      "cheapest_usd": 381,
+      "cheapest_eur": 340,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 381,
+          "eur": 340
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 381,
+          "eur": 340
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 574,
+          "eur": 512
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 574,
+          "eur": 512
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1291,
+          "eur": 1152
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/meribel"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Morzine",
+      "resort_slug": "morzine",
+      "country": "France",
+      "ski_area": "Portes du Soleil",
+      "km": 79,
+      "minutes": 80,
+      "cheapest_usd": 223,
+      "cheapest_eur": 198,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 223,
+          "eur": 198
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 260,
+          "eur": 231
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 359,
+          "eur": 320
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 376,
+          "eur": 335
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 789,
+          "eur": 704
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/morzine"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Saas-Fee",
+      "resort_slug": "saas-fee",
+      "country": "Switzerland",
+      "ski_area": "Valais",
+      "km": 225,
+      "minutes": 220,
+      "cheapest_usd": 494,
+      "cheapest_eur": 440,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 494,
+          "eur": 440
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 546,
+          "eur": 487
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 704,
+          "eur": 628
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 860,
+          "eur": 767
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1362,
+          "eur": 1216
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/saas-fee"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Saint-Gervais",
+      "resort_slug": "saint-gervais",
+      "country": "France",
+      "ski_area": "Haute-Savoie",
+      "km": 89,
+      "minutes": 98,
+      "cheapest_usd": 245,
+      "cheapest_eur": 218,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 245,
+          "eur": 218
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 245,
+          "eur": 218
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 274,
+          "eur": 244
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 417,
+          "eur": 372
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 604,
+          "eur": 538
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 890,
+          "eur": 794
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 890,
+          "eur": 794
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/saint-gervais"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Samoëns",
+      "resort_slug": "samoens",
+      "country": "France",
+      "ski_area": "Grand Massif",
+      "km": 79,
+      "minutes": 65,
+      "cheapest_usd": 225,
+      "cheapest_eur": 200,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 225,
+          "eur": 200
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 251,
+          "eur": 224
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 346,
+          "eur": 308
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 389,
+          "eur": 346
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 604,
+          "eur": 538
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 890,
+          "eur": 794
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 890,
+          "eur": 794
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/samoens"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Tignes",
+      "resort_slug": "tignes",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 226,
+      "minutes": 230,
+      "cheapest_usd": 417,
+      "cheapest_eur": 372,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 417,
+          "eur": 372
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 417,
+          "eur": 372
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 604,
+          "eur": 538
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1335,
+          "eur": 1191
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1362,
+          "eur": 1216
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1392,
+          "eur": 1242
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/tignes"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Val d'Isère",
+      "resort_slug": "val-disere",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 227,
+      "minutes": 165,
+      "cheapest_usd": 417,
+      "cheapest_eur": 372,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 417,
+          "eur": 372
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 446,
+          "eur": 397
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 574,
+          "eur": 512
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 717,
+          "eur": 640
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1335,
+          "eur": 1191
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1392,
+          "eur": 1242
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1392,
+          "eur": 1242
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/val-disere"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Val Thorens",
+      "resort_slug": "val-thorens",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 161,
+      "minutes": 169,
+      "cheapest_usd": 381,
+      "cheapest_eur": 340,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 381,
+          "eur": 340
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 453,
+          "eur": 404
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 574,
+          "eur": 512
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1349,
+          "eur": 1204
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1406,
+          "eur": 1255
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/val-thorens"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Verbier",
+      "resort_slug": "verbier",
+      "country": "Switzerland",
+      "ski_area": "Valais",
+      "km": 160,
+      "minutes": 110,
+      "cheapest_usd": 475,
+      "cheapest_eur": 423,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 475,
+          "eur": 423
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 573,
+          "eur": 511
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 596,
+          "eur": 532
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 668,
+          "eur": 596
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1076,
+          "eur": 960
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1076,
+          "eur": 960
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1147,
+          "eur": 1024
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/verbier"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Villars-sur-Ollon",
+      "resort_slug": "villars-sur-ollon",
+      "country": "Switzerland",
+      "ski_area": "Vaud",
+      "km": 122,
+      "minutes": 90,
+      "cheapest_usd": 395,
+      "cheapest_eur": 352,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 395,
+          "eur": 352
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 475,
+          "eur": 423
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 861,
+          "eur": 768
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 932,
+          "eur": 832
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 932,
+          "eur": 832
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/villars-sur-ollon"
+    },
+    {
+      "airport": "GVA",
+      "resort": "Zermatt (Täsch)",
+      "resort_slug": "zermatt-tasch",
+      "country": "Switzerland",
+      "ski_area": "Valais",
+      "km": 255,
+      "minutes": 180,
+      "cheapest_usd": 669,
+      "cheapest_eur": 597,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 669,
+          "eur": 597
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 704,
+          "eur": 628
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 814,
+          "eur": 726
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 847,
+          "eur": 756
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1406,
+          "eur": 1255
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1406,
+          "eur": 1255
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gva/to/zermatt-tasch"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Arosa",
+      "resort_slug": "arosa",
+      "country": "Switzerland",
+      "ski_area": "Graubünden",
+      "km": 152,
+      "minutes": 150,
+      "cheapest_usd": 502,
+      "cheapest_eur": 448,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 521,
+          "eur": 464
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 603,
+          "eur": 537
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1470,
+          "eur": 1312
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1697,
+          "eur": 1515
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/arosa"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Davos",
+      "resort_slug": "davos",
+      "country": "Switzerland",
+      "ski_area": "Graubünden",
+      "km": 178,
+      "minutes": 177,
+      "cheapest_usd": 430,
+      "cheapest_eur": 383,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 430,
+          "eur": 383
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 431,
+          "eur": 384
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 861,
+          "eur": 768
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 932,
+          "eur": 832
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/davos"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Engelberg",
+      "resort_slug": "engelberg",
+      "country": "Switzerland",
+      "ski_area": "Central Switzerland",
+      "km": 100,
+      "minutes": 75,
+      "cheapest_usd": 286,
+      "cheapest_eur": 255,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 286,
+          "eur": 255
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 359,
+          "eur": 320
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 359,
+          "eur": 320
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 460,
+          "eur": 410
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 704,
+          "eur": 628
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1183,
+          "eur": 1056
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/engelberg"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Flims Laax",
+      "resort_slug": "flims-laax",
+      "country": "Switzerland",
+      "ski_area": "Graubünden",
+      "km": 142,
+      "minutes": 120,
+      "cheapest_usd": 403,
+      "cheapest_eur": 359,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 403,
+          "eur": 359
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 704,
+          "eur": 628
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 991,
+          "eur": 884
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1470,
+          "eur": 1312
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/flims-laax"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Grindelwald",
+      "resort_slug": "grindelwald",
+      "country": "Switzerland",
+      "ski_area": "Bernese Oberland",
+      "km": 165,
+      "minutes": 175,
+      "cheapest_usd": 395,
+      "cheapest_eur": 352,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 395,
+          "eur": 352
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 399,
+          "eur": 355
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 643,
+          "eur": 573
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 861,
+          "eur": 768
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1219,
+          "eur": 1088
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/grindelwald"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Klosters",
+      "resort_slug": "klosters",
+      "country": "Switzerland",
+      "ski_area": "Graubünden",
+      "km": 150,
+      "minutes": 105,
+      "cheapest_usd": 431,
+      "cheapest_eur": 384,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 431,
+          "eur": 384
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 431,
+          "eur": 384
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 431,
+          "eur": 384
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 970,
+          "eur": 866
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 991,
+          "eur": 884
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1668,
+          "eur": 1488
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/klosters"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Lech am Arlberg",
+      "resort_slug": "lech-am-arlberg",
+      "country": "Austria",
+      "ski_area": "Arlberg",
+      "km": 215,
+      "minutes": 160,
+      "cheapest_usd": 573,
+      "cheapest_eur": 511,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 573,
+          "eur": 511
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 573,
+          "eur": 511
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 704,
+          "eur": 628
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 717,
+          "eur": 640
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1434,
+          "eur": 1280
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1715,
+          "eur": 1530
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/lech-am-arlberg"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "St. Anton am Arlberg",
+      "resort_slug": "st-anton-am-arlberg",
+      "country": "Austria",
+      "ski_area": "Arlberg",
+      "km": 195,
+      "minutes": 125,
+      "cheapest_usd": 502,
+      "cheapest_eur": 448,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 502,
+          "eur": 448
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 761,
+          "eur": 679
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1076,
+          "eur": 960
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1219,
+          "eur": 1088
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/st-anton-am-arlberg"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "St. Moritz",
+      "resort_slug": "st-moritz",
+      "country": "Switzerland",
+      "ski_area": "Graubünden",
+      "km": 201,
+      "minutes": 180,
+      "cheapest_usd": 573,
+      "cheapest_eur": 511,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 573,
+          "eur": 511
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 646,
+          "eur": 576
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 789,
+          "eur": 704
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 861,
+          "eur": 768
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 905,
+          "eur": 807
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1090,
+          "eur": 973
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/st-moritz"
+    },
+    {
+      "airport": "ZRH",
+      "resort": "Zermatt (Täsch)",
+      "resort_slug": "zermatt-tasch",
+      "country": "Switzerland",
+      "ski_area": "Valais",
+      "km": 236,
+      "minutes": 270,
+      "cheapest_usd": 869,
+      "cheapest_eur": 775,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 869,
+          "eur": 775
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 1004,
+          "eur": 896
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 1004,
+          "eur": 896
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 1291,
+          "eur": 1152
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1864,
+          "eur": 1664
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 2050,
+          "eur": 1830
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/zrh/to/zermatt-tasch"
+    },
+    {
+      "airport": "INN",
+      "resort": "Alpbach",
+      "resort_slug": "alpbach",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 60,
+      "minutes": 50,
+      "cheapest_usd": 168,
+      "cheapest_eur": 150,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 168,
+          "eur": 150
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 180,
+          "eur": 160
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 189,
+          "eur": 168
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 216,
+          "eur": 192
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/alpbach"
+    },
+    {
+      "airport": "INN",
+      "resort": "Hintertux",
+      "resort_slug": "hintertux",
+      "country": "Austria",
+      "ski_area": "Zillertal",
+      "km": 98,
+      "minutes": 130,
+      "cheapest_usd": 243,
+      "cheapest_eur": 216,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 243,
+          "eur": 216
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 254,
+          "eur": 226
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 297,
+          "eur": 264
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/hintertux"
+    },
+    {
+      "airport": "INN",
+      "resort": "Ischgl",
+      "resort_slug": "ischgl",
+      "country": "Austria",
+      "ski_area": "Paznaun",
+      "km": 96,
+      "minutes": 65,
+      "cheapest_usd": 243,
+      "cheapest_eur": 216,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 243,
+          "eur": 216
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 255,
+          "eur": 227
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 268,
+          "eur": 239
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 284,
+          "eur": 252
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/ischgl"
+    },
+    {
+      "airport": "INN",
+      "resort": "Kitzbühel",
+      "resort_slug": "kitzbuhel",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 99,
+      "minutes": 70,
+      "cheapest_usd": 255,
+      "cheapest_eur": 227,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 255,
+          "eur": 227
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 268,
+          "eur": 239
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 276,
+          "eur": 246
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 344,
+          "eur": 306
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/kitzbuhel"
+    },
+    {
+      "airport": "INN",
+      "resort": "Lech am Arlberg",
+      "resort_slug": "lech-am-arlberg",
+      "country": "Austria",
+      "ski_area": "Arlberg",
+      "km": 112,
+      "minutes": 80,
+      "cheapest_usd": 250,
+      "cheapest_eur": 222,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 250,
+          "eur": 222
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 312,
+          "eur": 278
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 322,
+          "eur": 287
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 355,
+          "eur": 316
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/lech-am-arlberg"
+    },
+    {
+      "airport": "INN",
+      "resort": "Mayrhofen",
+      "resort_slug": "mayrhofen",
+      "country": "Austria",
+      "ski_area": "Zillertal",
+      "km": 76,
+      "minutes": 60,
+      "cheapest_usd": 192,
+      "cheapest_eur": 171,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 192,
+          "eur": 171
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 202,
+          "eur": 180
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 212,
+          "eur": 189
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 230,
+          "eur": 204
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/mayrhofen"
+    },
+    {
+      "airport": "INN",
+      "resort": "Obergurgl",
+      "resort_slug": "obergurgl",
+      "country": "Austria",
+      "ski_area": "Ötztal",
+      "km": 94,
+      "minutes": 75,
+      "cheapest_usd": 263,
+      "cheapest_eur": 234,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 263,
+          "eur": 234
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 268,
+          "eur": 239
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 284,
+          "eur": 252
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/obergurgl"
+    },
+    {
+      "airport": "INN",
+      "resort": "Seefeld in Tirol",
+      "resort_slug": "seefeld-in-tirol",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 27,
+      "minutes": 58,
+      "cheapest_usd": 77,
+      "cheapest_eur": 68,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 77,
+          "eur": 68
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 79,
+          "eur": 70
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 83,
+          "eur": 73
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 220,
+          "eur": 196
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/seefeld-in-tirol"
+    },
+    {
+      "airport": "INN",
+      "resort": "Selva di Val Gardena",
+      "resort_slug": "selva-di-val-gardena",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 121,
+      "minutes": 100,
+      "cheapest_usd": 269,
+      "cheapest_eur": 240,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 283,
+          "eur": 251
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 341,
+          "eur": 303
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 351,
+          "eur": 312
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/selva-di-val-gardena"
+    },
+    {
+      "airport": "INN",
+      "resort": "Serfaus",
+      "resort_slug": "serfaus",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 89,
+      "minutes": 65,
+      "cheapest_usd": 228,
+      "cheapest_eur": 202,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 228,
+          "eur": 202
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 236,
+          "eur": 210
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 249,
+          "eur": 221
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 299,
+          "eur": 266
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/serfaus"
+    },
+    {
+      "airport": "INN",
+      "resort": "Sölden",
+      "resort_slug": "solden",
+      "country": "Austria",
+      "ski_area": "Ötztal",
+      "km": 80,
+      "minutes": 60,
+      "cheapest_usd": 189,
+      "cheapest_eur": 168,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 189,
+          "eur": 168
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 228,
+          "eur": 202
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 230,
+          "eur": 204
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 268,
+          "eur": 239
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/solden"
+    },
+    {
+      "airport": "INN",
+      "resort": "St. Anton am Arlberg",
+      "resort_slug": "st-anton-am-arlberg",
+      "country": "Austria",
+      "ski_area": "Arlberg",
+      "km": 93,
+      "minutes": 60,
+      "cheapest_usd": 239,
+      "cheapest_eur": 212,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 239,
+          "eur": 212
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 262,
+          "eur": 233
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 263,
+          "eur": 234
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 276,
+          "eur": 246
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/inn/to/st-anton-am-arlberg"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Bad Gastein",
+      "resort_slug": "bad-gastein",
+      "country": "Austria",
+      "ski_area": "Gastein",
+      "km": 96,
+      "minutes": 75,
+      "cheapest_usd": 269,
+      "cheapest_eur": 240,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 297,
+          "eur": 264
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 309,
+          "eur": 275
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 310,
+          "eur": 276
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/bad-gastein"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Bad Hofgastein",
+      "resort_slug": "bad-hofgastein",
+      "country": "Austria",
+      "ski_area": "Gastein",
+      "km": 89,
+      "minutes": 65,
+      "cheapest_usd": 269,
+      "cheapest_eur": 240,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 269,
+          "eur": 240
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 297,
+          "eur": 264
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/bad-hofgastein"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Flachau",
+      "resort_slug": "flachau",
+      "country": "Austria",
+      "ski_area": "Ski amadé",
+      "km": 72,
+      "minutes": 50,
+      "cheapest_usd": 172,
+      "cheapest_eur": 152,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 172,
+          "eur": 152
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 188,
+          "eur": 167
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 196,
+          "eur": 174
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 256,
+          "eur": 228
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/flachau"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Kaprun",
+      "resort_slug": "kaprun",
+      "country": "Austria",
+      "ski_area": "Salzburg",
+      "km": 100,
+      "minutes": 80,
+      "cheapest_usd": 236,
+      "cheapest_eur": 210,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 236,
+          "eur": 210
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 256,
+          "eur": 228
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 297,
+          "eur": 264
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 310,
+          "eur": 276
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/kaprun"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Kitzbühel",
+      "resort_slug": "kitzbuhel",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 74,
+      "minutes": 65,
+      "cheapest_usd": 176,
+      "cheapest_eur": 156,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 176,
+          "eur": 156
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 192,
+          "eur": 171
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 201,
+          "eur": 179
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 250,
+          "eur": 222
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/kitzbuhel"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Obertauern",
+      "resort_slug": "obertauern",
+      "country": "Austria",
+      "ski_area": "Salzburg",
+      "km": 93,
+      "minutes": 65,
+      "cheapest_usd": 220,
+      "cheapest_eur": 196,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 220,
+          "eur": 196
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 242,
+          "eur": 215
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 253,
+          "eur": 225
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 310,
+          "eur": 276
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/obertauern"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Schladming",
+      "resort_slug": "schladming",
+      "country": "Austria",
+      "ski_area": "Styria",
+      "km": 90,
+      "minutes": 65,
+      "cheapest_usd": 213,
+      "cheapest_eur": 190,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 213,
+          "eur": 190
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 234,
+          "eur": 208
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 245,
+          "eur": 218
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 307,
+          "eur": 273
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/schladming"
+    },
+    {
+      "airport": "SZG",
+      "resort": "Zell am See",
+      "resort_slug": "zell-am-see",
+      "country": "Austria",
+      "ski_area": "Salzburg",
+      "km": 82,
+      "minutes": 85,
+      "cheapest_usd": 226,
+      "cheapest_eur": 201,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 226,
+          "eur": 201
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 243,
+          "eur": 216
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 246,
+          "eur": 219
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 297,
+          "eur": 264
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/szg/to/zell-am-see"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Alpe d'Huez",
+      "resort_slug": "alpe-dhuez",
+      "country": "France",
+      "ski_area": "Isère",
+      "km": 152,
+      "minutes": 120,
+      "cheapest_usd": 474,
+      "cheapest_eur": 423,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1264,
+          "eur": 1128
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/alpe-dhuez"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Chamonix",
+      "resort_slug": "chamonix",
+      "country": "France",
+      "ski_area": "Haute-Savoie",
+      "km": 221,
+      "minutes": 130,
+      "cheapest_usd": 617,
+      "cheapest_eur": 550,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 870,
+          "eur": 776
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1564,
+          "eur": 1396
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/chamonix"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Courchevel",
+      "resort_slug": "courchevel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 188,
+      "minutes": 135,
+      "cheapest_usd": 554,
+      "cheapest_eur": 494,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 554,
+          "eur": 494
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 711,
+          "eur": 634
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1817,
+          "eur": 1622
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/courchevel"
+    },
+    {
+      "airport": "LYS",
+      "resort": "La Plagne",
+      "resort_slug": "la-plagne",
+      "country": "France",
+      "ski_area": "Paradiski",
+      "km": 198,
+      "minutes": 140,
+      "cheapest_usd": 601,
+      "cheapest_eur": 536,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 601,
+          "eur": 536
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1817,
+          "eur": 1622
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/la-plagne"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Les Deux Alpes",
+      "resort_slug": "les-deux-alpes",
+      "country": "France",
+      "ski_area": "Isère",
+      "km": 157,
+      "minutes": 120,
+      "cheapest_usd": 443,
+      "cheapest_eur": 395,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 443,
+          "eur": 395
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 576,
+          "eur": 514
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 665,
+          "eur": 593
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1264,
+          "eur": 1128
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/les-deux-alpes"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Megève",
+      "resort_slug": "megeve",
+      "country": "France",
+      "ski_area": "Haute-Savoie",
+      "km": 200,
+      "minutes": 140,
+      "cheapest_usd": 632,
+      "cheapest_eur": 564,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 870,
+          "eur": 776
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 931,
+          "eur": 831
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1549,
+          "eur": 1382
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/megeve"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Méribel",
+      "resort_slug": "meribel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 180,
+      "minutes": 120,
+      "cheapest_usd": 554,
+      "cheapest_eur": 494,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 554,
+          "eur": 494
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 2133,
+          "eur": 1904
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/meribel"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Tignes",
+      "resort_slug": "tignes",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 219,
+      "minutes": 160,
+      "cheapest_usd": 617,
+      "cheapest_eur": 550,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 870,
+          "eur": 776
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 2053,
+          "eur": 1833
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/tignes"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Val d'Isère",
+      "resort_slug": "val-disere",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 221,
+      "minutes": 160,
+      "cheapest_usd": 632,
+      "cheapest_eur": 564,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 759,
+          "eur": 677
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 769,
+          "eur": 686
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 823,
+          "eur": 734
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1817,
+          "eur": 1622
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/val-disere"
+    },
+    {
+      "airport": "LYS",
+      "resort": "Val Thorens",
+      "resort_slug": "val-thorens",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 200,
+      "minutes": 145,
+      "cheapest_usd": 586,
+      "cheapest_eur": 522,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 586,
+          "eur": 522
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 696,
+          "eur": 621
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 759,
+          "eur": 677
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1831,
+          "eur": 1635
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/lys/to/val-thorens"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Bardonecchia",
+      "resort_slug": "bardonecchia",
+      "country": "Italy",
+      "ski_area": "Piedmont",
+      "km": 110,
+      "minutes": 85,
+      "cheapest_usd": 364,
+      "cheapest_eur": 324,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 364,
+          "eur": 324
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 387,
+          "eur": 345
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 404,
+          "eur": 360
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 427,
+          "eur": 381
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/bardonecchia"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Cervinia",
+      "resort_slug": "cervinia",
+      "country": "Italy",
+      "ski_area": "Aosta Valley",
+      "km": 120,
+      "minutes": 100,
+      "cheapest_usd": 418,
+      "cheapest_eur": 372,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 418,
+          "eur": 372
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 441,
+          "eur": 393
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 470,
+          "eur": 419
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 485,
+          "eur": 432
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/cervinia"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Champoluc",
+      "resort_slug": "champoluc",
+      "country": "Italy",
+      "ski_area": "Aosta Valley",
+      "km": 107,
+      "minutes": 85,
+      "cheapest_usd": 364,
+      "cheapest_eur": 324,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 364,
+          "eur": 324
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 404,
+          "eur": 360
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 404,
+          "eur": 360
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 448,
+          "eur": 399
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/champoluc"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Courmayeur",
+      "resort_slug": "courmayeur",
+      "country": "Italy",
+      "ski_area": "Aosta Valley",
+      "km": 155,
+      "minutes": 90,
+      "cheapest_usd": 512,
+      "cheapest_eur": 456,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 512,
+          "eur": 456
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 538,
+          "eur": 480
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 605,
+          "eur": 540
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 605,
+          "eur": 540
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/courmayeur"
+    },
+    {
+      "airport": "TRN",
+      "resort": "La Thuile",
+      "resort_slug": "la-thuile",
+      "country": "Italy",
+      "ski_area": "Aosta Valley",
+      "km": 160,
+      "minutes": 110,
+      "cheapest_usd": 512,
+      "cheapest_eur": 456,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 512,
+          "eur": 456
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 572,
+          "eur": 510
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 605,
+          "eur": 540
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 633,
+          "eur": 564
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/la-thuile"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Montgenèvre",
+      "resort_slug": "montgenevre",
+      "country": "France",
+      "ski_area": "Via Lattea",
+      "km": 115,
+      "minutes": 100,
+      "cheapest_usd": 377,
+      "cheapest_eur": 336,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 377,
+          "eur": 336
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 377,
+          "eur": 336
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 404,
+          "eur": 360
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 440,
+          "eur": 392
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/montgenevre"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Sauze d'Oulx",
+      "resort_slug": "sauze-doulx",
+      "country": "Italy",
+      "ski_area": "Via Lattea",
+      "km": 97,
+      "minutes": 65,
+      "cheapest_usd": 364,
+      "cheapest_eur": 324,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 364,
+          "eur": 324
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 390,
+          "eur": 348
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/sauze-doulx"
+    },
+    {
+      "airport": "TRN",
+      "resort": "Sestriere",
+      "resort_slug": "sestriere",
+      "country": "Italy",
+      "ski_area": "Via Lattea",
+      "km": 110,
+      "minutes": 75,
+      "cheapest_usd": 364,
+      "cheapest_eur": 324,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 364,
+          "eur": 324
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 404,
+          "eur": 360
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 409,
+          "eur": 364
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 471,
+          "eur": 420
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/trn/to/sestriere"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Alpe d'Huez",
+      "resort_slug": "alpe-dhuez",
+      "country": "France",
+      "ski_area": "Isère",
+      "km": 108,
+      "minutes": 100,
+      "cheapest_usd": 365,
+      "cheapest_eur": 325,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 365,
+          "eur": 325
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 380,
+          "eur": 339
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 492,
+          "eur": 438
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1106,
+          "eur": 987
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/alpe-dhuez"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Courchevel",
+      "resort_slug": "courchevel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 176,
+      "minutes": 135,
+      "cheapest_usd": 601,
+      "cheapest_eur": 536,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 601,
+          "eur": 536
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 839,
+          "eur": 748
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1564,
+          "eur": 1396
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/courchevel"
+    },
+    {
+      "airport": "GNB",
+      "resort": "La Plagne",
+      "resort_slug": "la-plagne",
+      "country": "France",
+      "ski_area": "Paradiski",
+      "km": 200,
+      "minutes": 140,
+      "cheapest_usd": 617,
+      "cheapest_eur": 550,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 759,
+          "eur": 677
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1564,
+          "eur": 1396
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/la-plagne"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Les Deux Alpes",
+      "resort_slug": "les-deux-alpes",
+      "country": "France",
+      "ski_area": "Isère",
+      "km": 110,
+      "minutes": 90,
+      "cheapest_usd": 459,
+      "cheapest_eur": 409,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 459,
+          "eur": 409
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 586,
+          "eur": 522
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1106,
+          "eur": 987
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/les-deux-alpes"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Les Menuires",
+      "resort_slug": "les-menuires",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 180,
+      "minutes": 150,
+      "cheapest_usd": 617,
+      "cheapest_eur": 550,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 696,
+          "eur": 621
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1564,
+          "eur": 1396
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/les-menuires"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Méribel",
+      "resort_slug": "meribel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 168,
+      "minutes": 120,
+      "cheapest_usd": 586,
+      "cheapest_eur": 522,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 586,
+          "eur": 522
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 665,
+          "eur": 593
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/meribel"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Tignes",
+      "resort_slug": "tignes",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 215,
+      "minutes": 160,
+      "cheapest_usd": 632,
+      "cheapest_eur": 564,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 665,
+          "eur": 593
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 759,
+          "eur": 677
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 870,
+          "eur": 776
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1580,
+          "eur": 1410
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/tignes"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Val d'Isère",
+      "resort_slug": "val-disere",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 210,
+      "minutes": 160,
+      "cheapest_usd": 632,
+      "cheapest_eur": 564,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 823,
+          "eur": 734
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1580,
+          "eur": 1410
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/val-disere"
+    },
+    {
+      "airport": "GNB",
+      "resort": "Val Thorens",
+      "resort_slug": "val-thorens",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 188,
+      "minutes": 140,
+      "cheapest_usd": 632,
+      "cheapest_eur": 564,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 790,
+          "eur": 705
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1564,
+          "eur": 1396
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/gnb/to/val-thorens"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Courchevel",
+      "resort_slug": "courchevel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 111,
+      "minutes": 95,
+      "cheapest_usd": 459,
+      "cheapest_eur": 409,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 459,
+          "eur": 409
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 492,
+          "eur": 438
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 554,
+          "eur": 494
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1580,
+          "eur": 1410
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1895,
+          "eur": 1692
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/courchevel"
+    },
+    {
+      "airport": "CMF",
+      "resort": "La Plagne",
+      "resort_slug": "la-plagne",
+      "country": "France",
+      "ski_area": "Paradiski",
+      "km": 125,
+      "minutes": 100,
+      "cheapest_usd": 459,
+      "cheapest_eur": 409,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 459,
+          "eur": 409
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 485,
+          "eur": 432
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 870,
+          "eur": 776
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/la-plagne"
+    },
+    {
+      "airport": "CMF",
+      "resort": "La Rosière",
+      "resort_slug": "la-rosiere",
+      "country": "France",
+      "ski_area": "Tarentaise",
+      "km": 137,
+      "minutes": 140,
+      "cheapest_usd": 601,
+      "cheapest_eur": 536,
+      "cars": [
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 601,
+          "eur": 536
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 696,
+          "eur": 621
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 759,
+          "eur": 677
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/la-rosiere"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Les Arcs",
+      "resort_slug": "les-arcs",
+      "country": "France",
+      "ski_area": "Paradiski",
+      "km": 126,
+      "minutes": 100,
+      "cheapest_usd": 474,
+      "cheapest_eur": 423,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 570,
+          "eur": 508
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 901,
+          "eur": 804
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/les-arcs"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Les Menuires",
+      "resort_slug": "les-menuires",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 117,
+      "minutes": 120,
+      "cheapest_usd": 459,
+      "cheapest_eur": 409,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 459,
+          "eur": 409
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 459,
+          "eur": 409
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 854,
+          "eur": 762
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/les-menuires"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Méribel",
+      "resort_slug": "meribel",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 102,
+      "minutes": 80,
+      "cheapest_usd": 443,
+      "cheapest_eur": 395,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 443,
+          "eur": 395
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 458,
+          "eur": 408
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 632,
+          "eur": 564
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 790,
+          "eur": 705
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/meribel"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Tignes",
+      "resort_slug": "tignes",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 142,
+      "minutes": 120,
+      "cheapest_usd": 492,
+      "cheapest_eur": 438,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 492,
+          "eur": 438
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 507,
+          "eur": 452
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 948,
+          "eur": 846
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/tignes"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Val d'Isère",
+      "resort_slug": "val-disere",
+      "country": "France",
+      "ski_area": "Espace Killy",
+      "km": 144,
+      "minutes": 120,
+      "cheapest_usd": 474,
+      "cheapest_eur": 423,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 511,
+          "eur": 456
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 617,
+          "eur": 550
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 981,
+          "eur": 875
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/val-disere"
+    },
+    {
+      "airport": "CMF",
+      "resort": "Val Thorens",
+      "resort_slug": "val-thorens",
+      "country": "France",
+      "ski_area": "Les 3 Vallées",
+      "km": 122,
+      "minutes": 100,
+      "cheapest_usd": 474,
+      "cheapest_eur": 423,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 474,
+          "eur": 423
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 507,
+          "eur": 452
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 570,
+          "eur": 508
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 712,
+          "eur": 635
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1737,
+          "eur": 1551
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 2053,
+          "eur": 1833
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/cmf/to/val-thorens"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Ischgl",
+      "resort_slug": "ischgl",
+      "country": "Austria",
+      "ski_area": "Paznaun",
+      "km": 243,
+      "minutes": 207,
+      "cheapest_usd": 457,
+      "cheapest_eur": 408,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 457,
+          "eur": 408
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 592,
+          "eur": 528
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 610,
+          "eur": 544
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 610,
+          "eur": 544
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 885,
+          "eur": 789
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 914,
+          "eur": 816
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 946,
+          "eur": 844
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 990,
+          "eur": 884
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/ischgl"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Kaprun",
+      "resort_slug": "kaprun",
+      "country": "Austria",
+      "ski_area": "Salzburg",
+      "km": 218,
+      "minutes": 160,
+      "cheapest_usd": 513,
+      "cheapest_eur": 457,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 513,
+          "eur": 457
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 554,
+          "eur": 494
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 665,
+          "eur": 593
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 747,
+          "eur": 666
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 833,
+          "eur": 743
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 865,
+          "eur": 772
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 897,
+          "eur": 800
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 929,
+          "eur": 829
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/kaprun"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Kitzbühel",
+      "resort_slug": "kitzbuhel",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 168,
+      "minutes": 115,
+      "cheapest_usd": 398,
+      "cheapest_eur": 354,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 398,
+          "eur": 354
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 398,
+          "eur": 354
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 413,
+          "eur": 368
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 495,
+          "eur": 442
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 672,
+          "eur": 599
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 686,
+          "eur": 612
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 686,
+          "eur": 612
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 718,
+          "eur": 640
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/kitzbuhel"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Mayrhofen",
+      "resort_slug": "mayrhofen",
+      "country": "Austria",
+      "ski_area": "Zillertal",
+      "km": 197,
+      "minutes": 125,
+      "cheapest_usd": 351,
+      "cheapest_eur": 313,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 351,
+          "eur": 313
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 428,
+          "eur": 381
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 440,
+          "eur": 392
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 481,
+          "eur": 429
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 824,
+          "eur": 735
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 824,
+          "eur": 735
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 824,
+          "eur": 735
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 885,
+          "eur": 789
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/mayrhofen"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Saalbach-Hinterglemm",
+      "resort_slug": "saalbach-hinterglemm",
+      "country": "Austria",
+      "ski_area": "Salzburg",
+      "km": 217,
+      "minutes": 160,
+      "cheapest_usd": 457,
+      "cheapest_eur": 408,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 457,
+          "eur": 408
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 475,
+          "eur": 423
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 557,
+          "eur": 497
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 586,
+          "eur": 523
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1138,
+          "eur": 1015
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1201,
+          "eur": 1072
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1201,
+          "eur": 1072
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1384,
+          "eur": 1235
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/saalbach-hinterglemm"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Seefeld in Tirol",
+      "resort_slug": "seefeld-in-tirol",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 162,
+      "minutes": 120,
+      "cheapest_usd": 376,
+      "cheapest_eur": 335,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 376,
+          "eur": 335
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 405,
+          "eur": 361
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 489,
+          "eur": 436
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 506,
+          "eur": 451
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 901,
+          "eur": 804
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 952,
+          "eur": 850
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 961,
+          "eur": 857
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 967,
+          "eur": 863
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/seefeld-in-tirol"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Serfaus",
+      "resort_slug": "serfaus",
+      "country": "Austria",
+      "ski_area": "Tyrol",
+      "km": 235,
+      "minutes": 197,
+      "cheapest_usd": 534,
+      "cheapest_eur": 476,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 534,
+          "eur": 476
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 595,
+          "eur": 531
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 644,
+          "eur": 574
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 812,
+          "eur": 725
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1646,
+          "eur": 1469
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1690,
+          "eur": 1509
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1735,
+          "eur": 1548
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/serfaus"
+    },
+    {
+      "airport": "MUC",
+      "resort": "Sölden",
+      "resort_slug": "solden",
+      "country": "Austria",
+      "ski_area": "Ötztal",
+      "km": 244,
+      "minutes": 201,
+      "cheapest_usd": 489,
+      "cheapest_eur": 436,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 489,
+          "eur": 436
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 578,
+          "eur": 515
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 682,
+          "eur": 608
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 690,
+          "eur": 615
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 914,
+          "eur": 816
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 961,
+          "eur": 857
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 990,
+          "eur": 884
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1089,
+          "eur": 972
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/muc/to/solden"
+    },
+    {
+      "airport": "MXP",
+      "resort": "Courmayeur",
+      "resort_slug": "courmayeur",
+      "country": "Italy",
+      "ski_area": "Aosta Valley",
+      "km": 215,
+      "minutes": 120,
+      "cheapest_usd": 491,
+      "cheapest_eur": 438,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 491,
+          "eur": 438
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 609,
+          "eur": 543
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 637,
+          "eur": 568
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 672,
+          "eur": 600
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 672,
+          "eur": 600
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 814,
+          "eur": 726
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 1076,
+          "eur": 960
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/mxp/to/courmayeur"
+    },
+    {
+      "airport": "MXP",
+      "resort": "St. Moritz",
+      "resort_slug": "st-moritz",
+      "country": "Switzerland",
+      "ski_area": "Graubünden",
+      "km": 207,
+      "minutes": 170,
+      "cheapest_usd": 485,
+      "cheapest_eur": 432,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 485,
+          "eur": 432
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 530,
+          "eur": 472
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 566,
+          "eur": 504
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 572,
+          "eur": 510
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1210,
+          "eur": 1080
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1613,
+          "eur": 1440
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/mxp/to/st-moritz"
+    },
+    {
+      "airport": "MXP",
+      "resort": "Zermatt (Täsch)",
+      "resort_slug": "zermatt-tasch",
+      "country": "Switzerland",
+      "ski_area": "Valais",
+      "km": 192,
+      "minutes": 180,
+      "cheapest_usd": 525,
+      "cheapest_eur": 468,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 525,
+          "eur": 468
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 566,
+          "eur": 504
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 566,
+          "eur": 504
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 605,
+          "eur": 540
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1217,
+          "eur": 1086
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1613,
+          "eur": 1440
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/mxp/to/zermatt-tasch"
+    },
+    {
+      "airport": "VCE",
+      "resort": "Cortina d'Ampezzo",
+      "resort_slug": "cortina-dampezzo",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 149,
+      "minutes": 115,
+      "cheapest_usd": 431,
+      "cheapest_eur": 388,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 431,
+          "eur": 388
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 438,
+          "eur": 394
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 487,
+          "eur": 438
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 555,
+          "eur": 500
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1110,
+          "eur": 1000
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1388,
+          "eur": 1250
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-17",
+      "url": "https://roboride.cc/airports/vce/to/cortina-dampezzo"
+    },
+    {
+      "airport": "VCE",
+      "resort": "Selva di Val Gardena",
+      "resort_slug": "selva-di-val-gardena",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 206,
+      "minutes": 227,
+      "cheapest_usd": 528,
+      "cheapest_eur": 475,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 528,
+          "eur": 475
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 555,
+          "eur": 500
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 633,
+          "eur": 570
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 694,
+          "eur": 625
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1041,
+          "eur": 938
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1249,
+          "eur": 1125
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1735,
+          "eur": 1563
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-17",
+      "url": "https://roboride.cc/airports/vce/to/selva-di-val-gardena"
+    },
+    {
+      "airport": "VCE",
+      "resort": "Ortisei",
+      "resort_slug": "ortisei",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 312,
+      "minutes": 225,
+      "cheapest_usd": 554,
+      "cheapest_eur": 499,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 554,
+          "eur": 499
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 611,
+          "eur": 550
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 667,
+          "eur": 600
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 765,
+          "eur": 688
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 1249,
+          "eur": 1125
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 1388,
+          "eur": 1250
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 1735,
+          "eur": 1563
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-17",
+      "url": "https://roboride.cc/airports/vce/to/ortisei"
+    },
+    {
+      "airport": "VRN",
+      "resort": "Madonna di Campiglio",
+      "resort_slug": "madonna-di-campiglio",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 175,
+      "minutes": 140,
+      "cheapest_usd": 401,
+      "cheapest_eur": 357,
+      "cars": [
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 401,
+          "eur": 357
+        },
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 420,
+          "eur": 375
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 463,
+          "eur": 413
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 700,
+          "eur": 625
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 700,
+          "eur": 625
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 700,
+          "eur": 625
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/vrn/to/madonna-di-campiglio"
+    },
+    {
+      "airport": "VRN",
+      "resort": "Selva di Val Gardena",
+      "resort_slug": "selva-di-val-gardena",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 192,
+      "minutes": 130,
+      "cheapest_usd": 533,
+      "cheapest_eur": 475,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 533,
+          "eur": 475
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 533,
+          "eur": 475
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 560,
+          "eur": 500
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 700,
+          "eur": 625
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 771,
+          "eur": 688
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 840,
+          "eur": 750
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/vrn/to/selva-di-val-gardena"
+    },
+    {
+      "airport": "VRN",
+      "resort": "Ortisei",
+      "resort_slug": "ortisei",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 186,
+      "minutes": 120,
+      "cheapest_usd": 515,
+      "cheapest_eur": 459,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 515,
+          "eur": 459
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 520,
+          "eur": 463
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 547,
+          "eur": 488
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 560,
+          "eur": 500
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 840,
+          "eur": 750
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 911,
+          "eur": 813
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/vrn/to/ortisei"
+    },
+    {
+      "airport": "VRN",
+      "resort": "Canazei",
+      "resort_slug": "canazei",
+      "country": "Italy",
+      "ski_area": "Dolomites",
+      "km": 201,
+      "minutes": 155,
+      "cheapest_usd": 533,
+      "cheapest_eur": 475,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 533,
+          "eur": 475
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 533,
+          "eur": 475
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 560,
+          "eur": 500
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 840,
+          "eur": 750
+        },
+        {
+          "name": "Minibus 13PAX",
+          "seats": 13,
+          "bags": 13,
+          "usd": 953,
+          "eur": 850
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/vrn/to/canazei"
+    },
+    {
+      "airport": "BCN",
+      "resort": "Andorra la Vella",
+      "resort_slug": "andorra-la-vella",
+      "country": "Andorra",
+      "ski_area": "Pyrenees",
+      "km": 202,
+      "minutes": 170,
+      "cheapest_usd": 306,
+      "cheapest_eur": 275,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 306,
+          "eur": 275
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 405,
+          "eur": 364
+        },
+        {
+          "name": "Premium Minibus",
+          "seats": 6,
+          "bags": 4,
+          "usd": 486,
+          "eur": 438
+        },
+        {
+          "name": "Minibus 16PAX",
+          "seats": 16,
+          "bags": 16,
+          "usd": 908,
+          "eur": 818
+        },
+        {
+          "name": "Minibus 19PAX",
+          "seats": 19,
+          "bags": 19,
+          "usd": 985,
+          "eur": 887
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-17",
+      "url": "https://roboride.cc/airports/bcn/to/andorra-la-vella"
+    },
+    {
+      "airport": "YVR",
+      "resort": "Whistler",
+      "resort_slug": "whistler",
+      "country": "Canada",
+      "ski_area": "British Columbia",
+      "km": 135,
+      "minutes": 120,
+      "cheapest_usd": 384,
+      "cheapest_eur": null,
+      "cars": [
+        {
+          "name": "Comfort",
+          "seats": 4,
+          "bags": 3,
+          "usd": 384
+        },
+        {
+          "name": "Minivan 4PAX",
+          "seats": 4,
+          "bags": 4,
+          "usd": 420
+        },
+        {
+          "name": "Business",
+          "seats": 3,
+          "bags": 3,
+          "usd": 456
+        },
+        {
+          "name": "Minibus 7PAX",
+          "seats": 7,
+          "bags": 7,
+          "usd": 900
+        },
+        {
+          "name": "Minibus 10PAX",
+          "seats": 10,
+          "bags": 10,
+          "usd": 900
+        }
+      ],
+      "operator": "Kiwitaxi",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/yvr/to/whistler"
+    }
+  ],
+  "us_routes": [
+    {
+      "airport": "DEN",
+      "resort": "Vail",
+      "resort_slug": "vail",
+      "from_usd": 99,
+      "pricing_basis": "from $99 per person",
+      "source": "viator.com, the listing's own page, run by Epic Mountain Express",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/vail"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Breckenridge",
+      "resort_slug": "breckenridge",
+      "from_usd": 79,
+      "pricing_basis": "from $79 per person",
+      "source": "viator.com, search for Denver airport to Breckenridge transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/breckenridge"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Winter Park",
+      "resort_slug": "winter-park",
+      "from_usd": 337,
+      "pricing_basis": "from $337, the price varying with the size of the group",
+      "source": "viator.com, search for Denver airport to Winter Park transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/winter-park"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Keystone",
+      "resort_slug": "keystone",
+      "from_usd": 129,
+      "pricing_basis": "from $129 per person",
+      "source": "viator.com, search for Denver airport to Breckenridge transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/keystone"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Copper Mountain",
+      "resort_slug": "copper-mountain",
+      "from_usd": 537,
+      "pricing_basis": "from $537, the price varying with the size of the group",
+      "source": "viator.com, search for Denver airport to Breckenridge transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/copper-mountain"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Beaver Creek",
+      "resort_slug": "beaver-creek",
+      "from_usd": 99,
+      "pricing_basis": "from $99 per person",
+      "source": "viator.com, the listing's own page, run by Epic Mountain Express",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/beaver-creek"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Steamboat Springs",
+      "resort_slug": "steamboat-springs",
+      "from_usd": 771,
+      "pricing_basis": "from $771, the price varying with the size of the group",
+      "source": "viator.com, search for Denver airport to Steamboat Springs transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/steamboat-springs"
+    },
+    {
+      "airport": "DEN",
+      "resort": "Aspen",
+      "resort_slug": "aspen",
+      "from_usd": 1200,
+      "pricing_basis": "from $1,200 per group",
+      "source": "viator.com, search for Denver airport to Aspen transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/den/to/aspen"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Park City",
+      "resort_slug": "park-city",
+      "from_usd": 299,
+      "pricing_basis": "from $299 per group",
+      "source": "viator.com, Salt Lake City airport and hotel transfers",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/park-city"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Deer Valley",
+      "resort_slug": "deer-valley",
+      "from_usd": 299,
+      "pricing_basis": "from $299 per group",
+      "source": "viator.com, Salt Lake City airport and hotel transfers",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/deer-valley"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Snowbird",
+      "resort_slug": "snowbird",
+      "from_usd": 52,
+      "pricing_basis": "a shared shuttle from $52 per adult one way, or a private vehicle",
+      "source": "altasnowbirdshuttle.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/snowbird"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Alta",
+      "resort_slug": "alta",
+      "from_usd": 52,
+      "pricing_basis": "a shared shuttle from $52 per adult one way, or a private vehicle",
+      "source": "altasnowbirdshuttle.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/alta"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Brighton",
+      "resort_slug": "brighton",
+      "from_usd": 208,
+      "pricing_basis": "a private SUV from $208 one way for 1 to 2 passengers, $248 for up to 4",
+      "source": "utahmountainshuttle.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/brighton"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Solitude",
+      "resort_slug": "solitude",
+      "from_usd": 208,
+      "pricing_basis": "a private SUV from $208 one way for 1 to 2 passengers, $248 for up to 4",
+      "source": "utahmountainshuttle.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/solitude"
+    },
+    {
+      "airport": "SLC",
+      "resort": "Snowbasin",
+      "resort_slug": "snowbasin",
+      "from_usd": 248,
+      "pricing_basis": "a private SUV from $248 one way for up to 4 passengers",
+      "source": "utahmountainshuttle.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/slc/to/snowbasin"
+    },
+    {
+      "airport": "EGE",
+      "resort": "Vail",
+      "resort_slug": "vail",
+      "from_usd": 325,
+      "pricing_basis": "from $325 per group",
+      "source": "viator.com, Vail transfers",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/ege/to/vail"
+    },
+    {
+      "airport": "EGE",
+      "resort": "Beaver Creek",
+      "resort_slug": "beaver-creek",
+      "from_usd": 325,
+      "pricing_basis": "from $325 per group",
+      "source": "viator.com, Vail transfers",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/ege/to/beaver-creek"
+    },
+    {
+      "airport": "EGE",
+      "resort": "Copper Mountain",
+      "resort_slug": "copper-mountain",
+      "from_usd": 615,
+      "pricing_basis": "a private SUV from $615 one way for up to 4 passengers",
+      "source": "blueskylimovail.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/ege/to/copper-mountain"
+    },
+    {
+      "airport": "EGE",
+      "resort": "Breckenridge",
+      "resort_slug": "breckenridge",
+      "from_usd": 958,
+      "pricing_basis": "from $958, the price varying with the size of the group",
+      "source": "viator.com, search for Eagle airport to Breckenridge Copper Mountain transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/ege/to/breckenridge"
+    },
+    {
+      "airport": "EGE",
+      "resort": "Aspen",
+      "resort_slug": "aspen",
+      "from_usd": 654,
+      "pricing_basis": "from $654 per group",
+      "source": "viator.com, Vail transfers",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/ege/to/aspen"
+    },
+    {
+      "airport": "JAC",
+      "resort": "Teton Village",
+      "resort_slug": "teton-village",
+      "from_usd": 150,
+      "pricing_basis": "from $150 per group",
+      "source": "viator.com, search for Jackson Hole airport transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/jac/to/teton-village"
+    },
+    {
+      "airport": "JAC",
+      "resort": "Snow King Mountain",
+      "resort_slug": "snow-king-mountain",
+      "from_usd": 110,
+      "pricing_basis": "from $110 per group",
+      "source": "viator.com, search for Jackson Hole airport transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/jac/to/snow-king-mountain"
+    },
+    {
+      "airport": "RNO",
+      "resort": "Palisades Tahoe",
+      "resort_slug": "palisades-tahoe",
+      "from_usd": 395,
+      "pricing_basis": "from $395, the price varying with the size of the group",
+      "source": "viator.com, search for Reno Tahoe airport transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/rno/to/palisades-tahoe"
+    },
+    {
+      "airport": "RNO",
+      "resort": "Northstar",
+      "resort_slug": "northstar",
+      "from_usd": 395,
+      "pricing_basis": "from $395, the price varying with the size of the group",
+      "source": "viator.com, search for Reno Tahoe airport transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/rno/to/northstar"
+    },
+    {
+      "airport": "RNO",
+      "resort": "Heavenly",
+      "resort_slug": "heavenly",
+      "from_usd": 307,
+      "pricing_basis": "from $307, the price varying with the size of the group",
+      "source": "viator.com, search for Reno Tahoe airport transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/rno/to/heavenly"
+    },
+    {
+      "airport": "RNO",
+      "resort": "Mount Rose",
+      "resort_slug": "mount-rose",
+      "from_usd": null,
+      "pricing_basis": null,
+      "source": null,
+      "read_on": null,
+      "url": "https://roboride.cc/airports/rno/to/mount-rose"
+    },
+    {
+      "airport": "RNO",
+      "resort": "Kirkwood",
+      "resort_slug": "kirkwood",
+      "from_usd": 929,
+      "pricing_basis": "a taxi from $929 for up to 2 passengers, or an SUV for up to 5 from $952",
+      "source": "ridebooker.com",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/rno/to/kirkwood"
+    },
+    {
+      "airport": "RNO",
+      "resort": "Mammoth Mountain",
+      "resort_slug": "mammoth-mountain",
+      "from_usd": 510,
+      "pricing_basis": "from $510, the price varying with the size of the group",
+      "source": "viator.com, search for Reno Tahoe airport transfer",
+      "read_on": "2026-12-16",
+      "url": "https://roboride.cc/airports/rno/to/mammoth-mountain"
+    }
+  ]
+}
