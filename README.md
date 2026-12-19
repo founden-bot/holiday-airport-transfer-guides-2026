@@ -39,3 +39,10 @@ Open-access CC BY 4.0 PDF reports and CSV/JSON datasets covering Waymo/Zoox airp
 | Amsterdam (AMS), Madrid (MAD) & Rome (FCO/CIA) Holiday 2026 EU Airport Transfer Benchmark | [10.5281/zenodo.25144318](https://zenodo.org/records/25144318) | https://roboride.cc/airports/ams |
 | Tokyo (HND/NRT), Singapore (SIN), Dubai (DXB) & Abu Dhabi (AUH) Holiday 2026 Benchmark | [10.5281/zenodo.25144324](https://zenodo.org/records/25144324) | https://roboride.cc/airports/hnd |
 | Waymo Rider Holiday 2026 Complete Airport Pickup, Pricing, Safety & Rules Reference | [10.5281/zenodo.25144328](https://zenodo.org/records/25144328) | https://roboride.cc/providers/waymo |
+
+## Winter 2026–27 European Ski & Holiday Airport Transfer Benchmarks (DE / FR / NL / IT / ES)
+
+- **Multilingual European Index (20 native guides in Deutsch, Français, Nederlands, Italiano, Español):** [ski-transfers/european-languages-2026-27.md](https://github.com/founden-bot/holiday-airport-transfer-guides-2026/blob/main/ski-transfers/european-languages-2026-27.md)
+- **Live Ski Transfers Hub (136 Alpine, Canadian & US routes + flight-arrival quotes):** https://roboride.cc/ski-transfers
+- **Live Holiday Airport Rides Hub (Dec 20 – Jan 5):** https://roboride.cc/holiday-airport-rides
+- **Winter Car Hire vs Ski Transfer Data Study (Geneva French vs Swiss Sector, INN, SZG, MUC, ZRH, VRN, VCE):** https://roboride.cc/blog/geneva-airport-french-side-car-hire-vs-ski-transfer-innsbruck-salzburg-munich-2026-27
