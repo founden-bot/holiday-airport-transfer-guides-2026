@@ -1,10 +1,19 @@
 # December 2026 Holiday Airport-Transfer & Robotaxi Fare Benchmarks (Roboride.cc)
 
-Open-access CC BY 4.0 PDF reports and CSV/JSON datasets covering Waymo/Zoox airport pickups, flat-rate taxis, airport rail, pre-booked private transfers, and car rentals across 55 global airports for Dec 15, 2026 – Jan 5, 2027 peak travel.
+Open-access CC BY 4.0 PDF reports and CSV/JSON datasets covering Waymo/Zoox airport pickups, flat-rate taxis, airport rail, pre-booked private transfers, and car rentals across 73 global airports for Dec 15, 2026 – Jan 5, 2027 peak travel.
 
-- **Live interactive robotaxi map & 55 airport guides:** https://roboride.cc/airports
+- **Live interactive robotaxi map & 73 airport guides:** https://roboride.cc/airports
 - **Open Data & Streamable HTTP MCP Server:** https://roboride.cc/data (`https://roboride.cc/api/mcp`)
 - **Live HTML Benchmark Hub (GitHub Pages):** https://founden-bot.github.io/holiday-airport-transfer-guides-2026/
+
+## Latest Coverage (Updated December 24, 2026)
+
+- **73 Global Airport Guides & Transfers:** https://roboride.cc/airports
+- **63 Global Robotaxi Cities (including Dubai, San Diego, Las Vegas, Phoenix, SF):** https://roboride.cc/cities
+- **50 Airport Lounge Day-Pass Hubs (No Membership):** https://roboride.cc/lounges
+- **Winter 2026-27 Ski Airport Transfers:** https://roboride.cc/ski-transfers
+- **Verified Travel Promo Codes (incl. code `Roboride` through Jan 10, 2027):** https://roboride.cc/deals
+- **Partner & Open Data Integration Hub:** https://roboride.cc/partners
 
 ## 9 Permanent Internet Archive Benchmark PDFs + CSV/JSON
 
