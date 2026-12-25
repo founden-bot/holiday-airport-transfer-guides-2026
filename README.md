@@ -55,3 +55,9 @@ Open-access CC BY 4.0 PDF reports and CSV/JSON datasets covering Waymo/Zoox airp
 - **Live Ski Transfers Hub (136 Alpine, Canadian & US routes + flight-arrival quotes):** https://roboride.cc/ski-transfers
 - **Live Holiday Airport Rides Hub (Dec 20 – Jan 5):** https://roboride.cc/holiday-airport-rides
 - **Winter Car Hire vs Ski Transfer Data Study (Geneva French vs Swiss Sector, INN, SZG, MUC, ZRH, VRN, VCE):** https://roboride.cc/blog/geneva-airport-french-side-car-hire-vs-ski-transfer-innsbruck-salzburg-munich-2026-27
+
+## CES 2027 & January 2027 US Airport Robotaxi Pickups (Updated December 25, 2026)
+
+- **[CES 2027 Airport Robotaxi Guide: LAS, PHX, SFO, LAX & AUS](https://roboride.cc/blog/ces-2027-us-airport-robotaxi-pickup-guide):** Verified terminal doors and geofence limits for Las Vegas (Zoox T1 Level 0 / T3 Door 55, Waymo phased, Vegas Loop intermittent), Phoenix (Waymo 24/7 curb with freeways paused), San Francisco (Waymo off domestic curbs via AirTrain), Los Angeles (no LAX terminal pickups), and Austin (Uber-Waymo & Tesla excluded), with pre-booked airport transfers, pay-per-visit lounge hubs (ahead of Priority Pass's Jan 6, 2027 fee update), and travel insurance comparisons.
+- **CES 2027 Las Vegas Shuttles & LVCC Guide:** https://roboride.cc/blog/las-vegas-airport-to-convention-center-ces-shuttle
+- **5-Hub Airport Lounge Day Passes:** [LAS](https://roboride.cc/lounges/las) · [PHX](https://roboride.cc/lounges/phx) · [SFO](https://roboride.cc/lounges/sfo) · [LAX](https://roboride.cc/lounges/lax) · [AUS](https://roboride.cc/lounges/aus)
